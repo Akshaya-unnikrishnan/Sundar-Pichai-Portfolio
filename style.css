@@ -1,0 +1,626 @@
+*{
+    margin: 0; 
+    padding: 0; 
+    font-family: "Google Sans", sans-serif;
+}
+
+.blu{
+    color: #4285F4;
+}
+.red{
+    color: #EA4335;
+}
+.gre{
+    color: #34A853;
+}
+.yel{
+    color: #FBBC05;
+}
+.grey{
+    color: darkgray;
+}
+
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 10px;
+    padding: 5px;
+}
+ul li{
+    margin: 5px;
+    padding: 5px;
+    display: inline-block;
+}
+ul li a{
+    text-decoration: none;
+    font-weight: bolder;
+    margin-right: 10px;
+}
+ul li a:hover{
+    text-shadow: 2px 4 px 6px;
+}
+
+header{
+  position: sticky;
+   top: 0;
+  z-index: 1;
+}
+.explo:hover{
+  transform: scale(1.05);
+}
+
+
+.main{
+    background-image: url(./sundarpichai1.png);
+    width: 100%;
+    height: 745px;
+    display: flex;
+    justify-content: space-around;
+}
+.intro p{
+  margin-top: 30px;
+margin-right: 50px;
+}
+.intro{
+  margin-top: 80px;
+  margin-left: 40px;
+  margin-right: 700px;
+  text-align: justify;
+}
+.intro h1{
+  font-size: 50px;
+}
+.explo{
+  color: white;
+  background-color: blue;
+  text-decoration: none;
+  display: inline-block;
+  padding: 10px;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+/* From Uiverse.io by SteveBloX */ 
+.card {
+  box-sizing: border-box;
+  width: 1100px;
+  height: 290px;
+  background: rgba(217, 217, 217, 0.58);
+  border: 1px solid white;
+  box-shadow: 12px 17px 51px rgba(0, 0, 0, 0.22);
+  backdrop-filter: blur(6px);
+  border-radius: 17px;
+  
+  cursor: pointer;
+  transition: all 0.5s;
+  
+  user-select: none;
+  font-weight: bolder;
+  color: black;
+  margin-top: 450px;
+  margin-right: 200px;
+}
+
+.card:hover {
+  border: 1px solid black;
+  transform: scale(1.05);
+}
+
+.card:active {
+  transform: scale(0.95) rotateZ(1.7deg);
+}
+.cardss{
+  margin: 10px;
+  padding: 10px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+}
+.coll{
+    box-sizing: border-box;
+background: rgba(217, 217, 217, 0.58);
+  border: 1px solid white;
+  box-shadow: 12px 17px 51px rgba(0, 0, 0, 0.22);
+  backdrop-filter: blur(6px);
+  border-radius: 17px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.5s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  font-weight: bolder;
+  color: black;
+  background-color: white;
+  width: 250px;
+  height: 120px;
+}
+.coll:hover {
+  border: 1px solid black;
+  transform: scale(1.05);
+}
+
+.coll:active {
+  transform: scale(0.95) rotateZ(1.7deg);
+}
+
+
+.about{
+  display: flex;
+  justify-content: space-evenly;
+  margin: 10px;
+  align-items: center;
+  text-align: justify;
+}
+
+#education{
+  margin: 10px;
+}
+
+.education{
+    position: relative;
+    margin: 70px auto;
+    width: 900px;
+}
+
+/* Vertical Line */
+
+.education::before{
+    content: "";
+    position: absolute;
+    left: 34px;
+    top: 0;
+    width: 4px;
+    height: 100%;
+    background: #4285F4;
+}
+
+/* Each Item */
+
+.edu-item{
+    display: flex;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+/* Dot */
+
+.circle{
+    position: absolute;
+    left: 26px;
+    width: 18px;
+    height: 18px;
+    background: #4285F4;
+    border-radius: 50%;
+    border: 4px solid white;
+    z-index: 2;
+}
+
+/* University Logo */
+
+.logo{
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    margin-left: 70px;
+    margin-right: 30px;
+}
+
+/* Card */
+
+.edu-card{
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(0,0,0,.12);
+    width: 500px;
+}
+
+.edu-card:hover{
+    transform: translateY(-5px);
+    transition: .3s;
+}
+
+
+
+.edu-card h3{
+    color:#1a73e8;
+    margin-bottom:8px;
+}
+
+.edu-card h4{
+    color:#333;
+    margin-bottom:6px;
+}
+
+.edu-card p{
+    color:#666;
+}
+
+
+/* career journey */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Poppins,sans-serif;
+}
+
+.career{
+
+    width:95%;
+    margin:80px auto;
+
+}
+
+.title{
+
+    text-align:center;
+    color:#2563eb;
+    margin-bottom:60px;
+
+}
+
+.timeline{
+
+    position:relative;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-start;
+
+}
+
+.line{
+
+    position:absolute;
+
+    top:35px;
+
+    left:6%;
+
+    width:88%;
+
+    height:3px;
+
+    background:#2563eb;
+
+    z-index:0;
+
+}
+
+.step{
+
+    width:140px;
+
+    text-align:center;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+.icon{
+
+    width:70px;
+
+    height:70px;
+
+    border-radius:50%;
+
+    background:white;
+
+    border:3px solid #e5e7eb;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin:auto;
+
+    transition:.4s;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+
+}
+
+.icon img{
+
+    width:38px;
+
+}
+
+.step:hover .icon{
+
+    transform:translateY(-8px);
+
+    border-color:#2563eb;
+
+}
+
+.step h3{
+
+    margin-top:18px;
+
+    font-size:15px;
+
+}
+
+.step span{
+
+    color:#2563eb;
+
+    font-weight:600;
+
+    display:block;
+
+    margin:8px 0;
+
+}
+
+.step p{
+
+    font-size:13px;
+
+    color:#555;
+
+}
+
+/* achievemnts */
+/* From Uiverse.io by joe-watson-sbf */ 
+.flip-card {
+  background-color: transparent;
+  width: 300px;
+  height: 300px;
+  perspective: 1000px;
+  font-family: sans-serif;
+}
+
+.titlee {
+  font-size: 1.5em;
+  font-weight: 900;
+  text-align: center;
+  margin: 0;
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-card-front, .flip-card-back {
+  box-shadow: 0 8px 14px 0 rgba(0,0,0,0.2);
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  border: 1px solid rgb(36, 33, 32);
+  border-radius: 1rem;
+}
+
+.flip-card-front {
+  background: linear-gradient(120deg, rgb(34, 77, 170) 60%, rgb(97, 98, 185) 88%,
+     rgb(41, 21, 141) 40%, rgba(78, 80, 140, 0.603) 48%);
+}
+
+.flip-card-back {
+  background: linear-gradient(120deg, rgb(103, 122, 156) 30%, rgb(106, 109, 140) 88%,
+     rgb(100, 92, 139) 40%, rgb(116, 108, 156) 78%);
+  color: white;
+  transform: rotateY(180deg);
+}
+.achie{
+  display: flex;
+  justify-content: space-around;
+  margin: 10px;
+}
+.achie img{
+  width: 300px;
+  height: 300px;
+}
+#achieve{
+  margin: 10px;
+  color: blue;
+}
+
+
+/* quotes */
+/* From Uiverse.io by gharsh11032000 */ 
+.card1 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 300px;
+  height: 360px;
+  padding: 32px;
+  border-radius: 24px;
+  overflow: hidden;
+  line-height: 1.6;
+  border: 1px solid #cccccc;
+  transition: all 0.48s cubic-bezier(0.23, 1, 0.32, 1);
+  text-align: justify;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: space-between;
+  gap: 8px;
+  color: #000000;
+  transition: all 0.48s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.content .quotes {
+  width: 48px;
+  height: 48px;
+}
+
+.content .qfooter {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.content .para {
+  z-index: 1;
+  opacity: 0.8;
+  font-size: 16px;
+  transition: all 0.48s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.card1:hover {
+  box-shadow: 8px 8px #0a3bffb8;
+  border-color: #0a3cff;
+  transform: translate(-8px, -8px);
+}
+
+
+.quotes{
+ display: flex;
+ justify-content: space-around;
+ margin: 10px;
+ margin-top: 10px;
+ padding: 10px;
+}
+#quote{
+  margin-top: 10px;
+  margin: 10px;
+}
+#gallery{
+    margin:50px 0;
+    text-align:center;
+}
+
+#gallery h1{
+    margin-bottom:30px;
+    font-size:35px;
+}
+
+.gallery{
+    width:90%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.gallery div{
+    overflow:hidden;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+}
+
+.gallery img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    display:block;
+    transition:0.4s;
+}
+
+.gallery img:hover{
+    transform:scale(1.08);
+}
+
+/* footer */
+.footer{
+    background:#222;
+    color:#fff;
+    padding:12px 20px 8px;
+    text-align:center;
+    
+}
+
+.footer-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    
+}
+
+.footer-box{
+    max-width:550px;
+}
+
+.footer-box h2{
+    font-size:28px;
+    margin-bottom:15px;
+    font-weight:600;
+}
+
+.footer-box p{
+    font-size:15px;
+    color:#ccc;
+    line-height:1.7;
+    margin-bottom:25px;
+}
+
+.social-icons{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+}
+
+.social-icons a{
+    width:40px;
+    height:40px;
+    border:1px solid #555;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-decoration:none;
+    color:#fff;
+    font-size:18px;
+    transition:0.3s;
+}
+
+.social-icons a:hover{
+    background:#fff;
+    color:#222;
+}
+
+.footer hr{
+    margin:30px 0 15px;
+    border:none;
+    border-top:1px solid #555;
+}
+
+.copyright{
+    font-size:14px;
+    color:#aaa;
+}
+
+
+html, body{
+    margin:0;
+    padding:0;
+    width:100%;
+    overflow-x:hidden;
+}
